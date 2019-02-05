@@ -23,4 +23,9 @@ https://youtu.be/VOqOk8QjlL8
 In this project the brushes are attached to running motors .when the current is passed through it the brushes starts rotating automatically and polishes the shoes.When the shoe is inserted in the slot as the brushes are rotating it starts polishing.In this project DC motor,brushes,pic controller with power supply,buzzer etc; are used
 
 https://youtu.be/tV1TMF5MYYQ
+By this source we came to know that the hardware materials used in the preparation of machine are micro controller,coil sensor,LCD,buzzer.And we learnt the automatic shoe polishing machanism.
+
+##Websites
+
+
 
