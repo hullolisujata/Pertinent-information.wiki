@@ -86,15 +86,17 @@ In the video we can see the simple automatic shoe polishing machine.The machine 
 ### DC motor(300 rpm)
 Geared DC motors can be defined as an extension of DC motor which already had its insight deatils demstrified hereA geared DC motor has a gear assembly attached to motor.The speed of the motor is counted in terms of rotation of the shaft per minute is termed as RPM.The gear assembly hekps in the increasing of the torque and reducing the speed.Using the correct combination of gears in gear mptor,its speed can be reduced to any desirable figure.This concept where gear reduces the speed of the vehicle but increases its torque is known as gear reduction.This insight will explore all the minor and major details that make the gear head and hence the working of the geared DC motors.
 
-(https://tse2.mm.bing.net/th?id=OIP.8GGgnjHG5lJ-x0KSaiUtegHaHa&pid=15.1&P=0&w=300&h=300)
-Image[6]DC motor
+![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30434/original/794574423/15w_gpg_motor_front.jpg)
+
+image[6] DC motor
 
 ### Arduino
 
 The ardunio Uno board is a microcontrooler based on the ATmega328.It has a 14 digital input/output pins in which 6 can be used as PWM outputs,an ICSP headerv,USB connection,6 analong inputs,a power jack and a reset button.This contains all the required the support needed for a microcontroller.
 
-https://tse4.mm.bing.net/th?id=OIP.kpVM9jyOJV73PCX1Fkp-ZQHaDv&pid=15.1&P=0&w=312&h=158
-Image[6]arduino
+![](http://arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg)
+
+image[7]arduino
 
 ### Transformer
 A transformer is a device that transfers electrical energy from one circuit to another through inductivitely coulped electrical conductors.A changing currrent is the first circuit creates changing magnetic field ,in turn the magnetic field induces the changing voltage in the second circuit.By adding a load to the secondary circuit,one can make current flow in the transformer,thus transforming energy from one circuit to other.It phenomenon of mutual induction. 
@@ -129,4 +131,4 @@ References
 1. https://www.electricaleasy.com/
 1. http://learnmech.com/automatic-shoe-cleaning-machine/
 1. https://youtu.be/VOqOk8QjlL8
-
+1. www.scholar.com
