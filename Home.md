@@ -2,11 +2,11 @@
 # NEED STATEMENT : AUTOMATIC SHOE POLISHING MACHINE
 A hotel at Hubballi is interested inputting up an automatic shoe polisher as a part of their service to customers. Unfortunately the existing solutions are quite costly and are asking you to make ready one lower price.
 
-# Pertinant information
+# Pertinent information
 ![](https://www.bing.com/images/search?view=detailV2&ccid=0pAw5CnL&id=6AB88FCA263809E5C39FF2606A3466E632D4E53E&thid=OIP.0pAw5CnLqNkzodh1noUuwQHaFb&mediaurl=http%3a%2f%2fwww.avroindia.com%2fimages%2fss4-b.png&exph=550&expw=750&q=automatic+shoe+polishing+machine.&simid=608030890834594637&selectedIndex=10)
 
 ## Introduction
-In this project the machine was designed and fabricated implicates this,called as "shoe sole cleaner with shoe polishing machine", here the shoe sole can be cleaned and polished in much less time with no effert.Most of the industries,hospitals,and educational institutions having a most laboratories like computer lab,instrumantation lab operational theatre and various production assembly sides in chemical parameutical industries etc. have to be free from dust and durt,which whould be carried through the shoe of the employees to the work area causing untidy environment and also sometimes husardous to the working environment.As prime importance given to the shoe selection nowdays,its maintaince is also being taken care.Since the employees are busy,they need automatic shoe polishing.The machine should have special features that it can automatically polish the shoe and give an indication after polishing the shoe. 
+In this project the machine was designed and fabricated implicates this,called as "shoe sole cleaner with shoe polishing machine", here the shoe sole can be cleaned and polished in much less time with no effort.Most of the industries,hospitals,and educational institutions having a most laboratories like computer lab,instrumentation lab operational theatre and various production assembly sides in chemical parameutical industries etc. have to be free from dust and dirt,which whould be carried through the shoe of the employees to the work area causing untidy environment and also sometimes husardous to the working environment.As prime importance given to the shoe selection nowdays,its maintaince is also being taken care.Since the employees are busy,they need automatic shoe polishing.The machine should have special features that it can automatically polish the shoe and give an indication after polishing the shoe. 
 
 Automatic shoe polishing machine is operated by the infrared system.  As we insert our shoes in the slot provided , the sensors get activated on soft brush present in it stop rotating automatically and polishes the shoes. The shoe polishing machine adopt low power, durable anti burn motor, motor speed and motor torque is most suitable for shoe polishing.
 
@@ -23,15 +23,14 @@ Automatic shoe polishing machine is operated by the infrared system.  As we inse
 
 ## Sources of information
           Source:youtube 
-https://youtu.be/VOqOk8QjlL8
 
 In this project the brushes are attached to running motors .when the current is passed through it the brushes starts rotating automatically and polishes the shoes.When the shoe is inserted in the slot as the brushes are rotating it starts polishing.In this project DC motor,brushes,pic controller with power supply,buzzer etc; are used
 
-https://youtu.be/tV1TMF5MYYQ
+1.https://youtu.be/tV1TMF5MYYQ
 By this source we came to know that the hardware materials used in the preparation of machine are micro controller,coil sensor,LCD,buzzer.And we learnt the automatic shoe polishing machanism.****
 
-https://youtu.be/-isSe2P8T-4
-In this project 
+2.https://youtu.be/-isSe2P8T-4
+
 
 source:websites
  1. https://patents.google.com/patent/US3831217A/en
@@ -57,10 +56,10 @@ In this website ,the automatic shoe polishing machine is of cylinderical shape.T
 
 
 2.![](https://www.euronics.co.in/shoe-shining-machine-ksm5)
-Image[5]KSM5 automatic shoe polishing machine
+Image[5]KSM5 automatic shoe polishing machine![]
 
 3.http://shoepolishingmachines.in/
-This is websites,where we can see a number of automatic shoe polishing machines with its models.Different model of shoe polishing machine have different mechanisms.Some automatic shoe polishing machine works on battery and some work on power.This websites gives information regarding different automatic shoe polishing machines.
+In this website,where we can see a number of automatic shoe polishing machines with its models.Different model of shoe polishing machine have different mechanisms.Some automatic shoe polishing machine works on battery and some work on power.This websites gives information regarding different automatic shoe polishing machines.
 
 ![](http://shoepolishingmachines.in/images/products/home/Shoe-Shining-Machine.jpg)
 Image[6].Model:VS-SSMO3 automatic shoe polishing machine.
@@ -85,9 +84,15 @@ In the video we can see the simple automatic shoe polishing machine.The machine 
 ### DC motor(300 rpm)
 Geared DC motors can be defined as an extension of DC motor which already had its insight deatils demstrified hereA geared DC motor has a gear assembly attached to motor.The speed of the motor is counted in terms of rotation of the shaft per minute is termed as RPM.The gear assembly hekps in the increasing of the torque and reducing the speed.Using the correct combination of gears in gear mptor,its speed can be reduced to any desirable figure.This concept where gear reduces the speed of the vehicle but increases its torque is known as gear reduction.This insight will explore all the minor and major details that make the gear head and hence the working of the geared DC motors.
 
+(https://tse2.mm.bing.net/th?id=OIP.8GGgnjHG5lJ-x0KSaiUtegHaHa&pid=15.1&P=0&w=300&h=300)
+Image[6]DC motor
+
 ### Arduino
 
 The ardunio Uno board is a microcontrooler based on the ATmega328.It has a 14 digital input/output pins in which 6 can be used as PWM outputs,an ICSP headerv,USB connection,6 analong inputs,a power jack and a reset button.This contains all the required the support needed for a microcontroller.
+
+https://tse4.mm.bing.net/th?id=OIP.kpVM9jyOJV73PCX1Fkp-ZQHaDv&pid=15.1&P=0&w=312&h=158
+Image[6]arduino
 
 ### Transformer
 A transformer is a device that transfers electrical energy from one circuit to another through inductivitely coulped electrical conductors.A changing currrent is the first circuit creates changing magnetic field ,in turn the magnetic field induces the changing voltage in the second circuit.By adding a load to the secondary circuit,one can make current flow in the transformer,thus transforming energy from one circuit to other.It phenomenon of mutual induction. 
@@ -111,5 +116,7 @@ tarting the motor and water pump.The brushes starts working automatically.Their 
 |5|Scotch mechanism|The scotch yoke is a reciprocating motion mechanism,converting the linear motion of a slider into rotational motion.|https://www.youtube.com/watch?v=k5gSeP8BVeM&feature=youtu.be|
 
 References
-https://www.electricaleasy.com/
-http://learnmech.com/automatic-shoe-cleaning-machine/
+1. https://www.electricaleasy.com/
+1. http://learnmech.com/automatic-shoe-cleaning-machine/
+1. https://youtu.be/VOqOk8QjlL8
+
