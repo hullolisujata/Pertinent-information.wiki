@@ -11,8 +11,10 @@ In this project the machine was designed and fabricated implicates this,called a
 Automatic shoe polishing machine is operated by the infrared system.  As we insert our shoes in the slot provided , the sensors get activated on soft brush present in it stop rotating automatically and polishes the shoes. The shoe polishing machine adopt low power, durable anti burn motor, motor speed and motor torque is most suitable for shoe polishing.
 
 ![](https://tse1.mm.bing.net/th?id=OIP.ek-D9daNkNZSrzN2XnFLXQEsEs&pid=15.1&P=0&w=300&h=300)
+
      Image[1].automatic shoe polishing machine.
 ![](http://images.lulusoso.com/upload/20110812/Automatic_Coin_Shoe_Polishing_Machine.jpg)
+
      Image[2].automatic shoe polishing machine.
 
 ## Features
@@ -55,7 +57,7 @@ Websites:
 In this website ,the automatic shoe polishing machine is of cylinderical shape.The brushes are connected at right and left of the shaft.DC motors are used to rotate the brushes.
 
 
-2.![](https://www.euronics.co.in/shoe-shining-machine-ksm5)
+2.(https://www.euronics.co.in/shoe-shining-machine-ksm5)
 Image[5]KSM5 automatic shoe polishing machine![]
 
 3.http://shoepolishingmachines.in/
@@ -97,6 +99,14 @@ Image[6]arduino
 ### Transformer
 A transformer is a device that transfers electrical energy from one circuit to another through inductivitely coulped electrical conductors.A changing currrent is the first circuit creates changing magnetic field ,in turn the magnetic field induces the changing voltage in the second circuit.By adding a load to the secondary circuit,one can make current flow in the transformer,thus transforming energy from one circuit to other.It phenomenon of mutual induction. 
 
+![](https://tse3.mm.bing.net/th?id=OIP.IYwuNLJ9EpPt0SD_VtNO0QHaHa&pid=15.1&P=0&w=300&h=300)
+image[7] transformer
+
+### Scotch mechanism
+The Scotch yoke  is a reciprocating motion mechanism, converting the linear motion of a slider into rotational motion, or vice versa. The piston or other reciprocating part is directly coupled to a sliding yoke with a slot that engages a pin on the rotating part. The location of the piston versus time is a sine wave of constant amplitude, and constant frequency given a constant rotational speed.
+
+![](https://tse2.mm.bing.net/th?id=OIP.HSN_42NPNokEus8mnswsXQHaDo&pid=15.1&P=0&w=325&h=160)
+image[8] scotch mechanism.
 
 ## Working principle
 
