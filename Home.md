@@ -27,7 +27,7 @@ Automatic shoe polishing machine is operated by the infrared system.  As we inse
           Source:youtube 
 
 1.https://youtu.be/tV1TMF5MYYQ
-By this source we came to know that the hardware materials used in the preparation of machine are micro controller,coil sensor,LCD,buzzer.And we learnt the automatic shoe polishing machanism.****
+By this source we came to know that the hardware materials used in the preparation of machine are micro controller,coil sensor,LCD,buzzer.And we learnt the automatic shoe polishing machanism.
 
 2.https://youtu.be/-isSe2P8T-4
 
