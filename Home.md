@@ -1,6 +1,6 @@
 
 # NEED STATEMENT : AUTOMATIC SHOE POLISHING MACHINE
-A hotel at Hubballi is interested inputting up an automatic shoe polisher as a part of their service to customers. Unfortunately the existing solutions are quite costly and are asking you to make ready one lower price.
+A hotel at Hubballi is interested inputting up an automatic shoe polisher as a part of their service to customers. Unfortunately the existing solutions are quite costly and are asking you to make ready one at lower price.
 
 # Pertinent information
 ![](https://www.bing.com/images/search?view=detailV2&ccid=0pAw5CnL&id=6AB88FCA263809E5C39FF2606A3466E632D4E53E&thid=OIP.0pAw5CnLqNkzodh1noUuwQHaFb&mediaurl=http%3a%2f%2fwww.avroindia.com%2fimages%2fss4-b.png&exph=550&expw=750&q=automatic+shoe+polishing+machine.&simid=608030890834594637&selectedIndex=10)
@@ -26,13 +26,12 @@ Automatic shoe polishing machine is operated by the infrared system.  As we inse
 ## Sources of information
           Source:youtube 
 
-In this project the brushes are attached to running motors .when the current is passed through it the brushes starts rotating automatically and polishes the shoes.When the shoe is inserted in the slot as the brushes are rotating it starts polishing.In this project DC motor,brushes,pic controller with power supply,buzzer etc; are used
-
 1.https://youtu.be/tV1TMF5MYYQ
 By this source we came to know that the hardware materials used in the preparation of machine are micro controller,coil sensor,LCD,buzzer.And we learnt the automatic shoe polishing machanism.****
 
 2.https://youtu.be/-isSe2P8T-4
 
+In this project the brushes are attached to running motors .when the current is passed through it the brushes starts rotating automatically and polishes the shoes.When the shoe is inserted in the slot as the brushes are rotating it starts polishing.In this project DC motor,brushes,pic controller with power supply,buzzer etc; are used
 
 source:websites
  1. https://patents.google.com/patent/US3831217A/en
@@ -58,6 +57,7 @@ In this website ,the automatic shoe polishing machine is of cylinderical shape.T
 
 
 2.(https://www.euronics.co.in/shoe-shining-machine-ksm5)
+![](https://shopping.euronics.co.in/wp-content/uploads/2018/05/KSM5.jpg)
 Image[5]KSM5 automatic shoe polishing machine![]
 
 3.http://shoepolishingmachines.in/
