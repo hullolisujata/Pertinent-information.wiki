@@ -83,7 +83,7 @@ In the video we can see the simple automatic shoe polishing machine.The machine 
 1. SCOTCH yoke mechanism.
 
 ### DC motor(300 rpm)
-Geared DC motors can be defined as an extension of DC motor which already had its insight deatils demstrified hereA geared DC motor has a gear assembly attached to motor.The speed of the motor is counted in terms of rotation of the shaft per minute is termed as RPM.The gear assembly hekps in the increasing of the torque and reducing the speed.Using the correct combination of gears in gear mptor,its speed can be reduced to any desirable figure.This concept where gear reduces the speed of the vehicle but increases its torque is known as gear reduction.This insight will explore all the minor and major details that make the gear head and hence the working of the geared DC motors.
+Geared DC motors can be defined as an extension of DC motor which already had its insight deatils demstrified. Here geared DC motor has a gear assembly attached to motor.The speed of the motor is counted in terms of rotation of the shaft per minute is termed as RPM.The gear assembly hekps in the increasing of the torque and reducing the speed.Using the correct combination of gears in gear mptor,its speed can be reduced to any desirable figure.This concept where gear reduces the speed of the vehicle but increases its torque is known as gear reduction.This insight will explore all the minor and major details that make the gear head and hence the working of the geared DC motors.
 
 ![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30434/original/794574423/15w_gpg_motor_front.jpg)
 
@@ -123,7 +123,7 @@ tarting the motor and water pump.The brushes starts working automatically.Their 
 |1|DC motor|A motor is an electrical machine which converts electrical energy into mechanical energy|https://www.electricaleasy.com/|
 |2|Transformer|It transfers electrical energy from one circuit to another inductively coupled electrical conductors.it works on the principle of mutual induction.|http://www.circuitstoday.com/transformer|
 |3|sensors|Infrared sensor is an electronic device that emits in order to sense some aspects of the surrounding.|https://www.azosensors.com/Article.aspx?ArticleID=339.|
-|4|Arduino|The arduino board is a microcontroller Wi-Fi adapter:Wi-Fi is a high speed interner connection and network connection without the use of cables|https://www.polishingequipments.com/products?gclid=EAIaIQobChMI856m0sin4AIV1AorCh2ekAflEAEYASAAEgLHXfD_BwE|
+|4|Arduino|The arduino board is a microcontroller Wi-Fi adapter:Wi-Fi is a high speed internet connection and network connection without the use of cables|https://www.polishingequipments.com/products?gclid=EAIaIQobChMI856m0sin4AIV1AorCh2ekAflEAEYASAAEgLHXfD_BwE|
 |5|Scotch mechanism|The scotch yoke is a reciprocating motion mechanism,converting the linear motion of a slider into rotational motion.|https://www.youtube.com/watch?v=k5gSeP8BVeM&feature=youtu.be|
 
 References
