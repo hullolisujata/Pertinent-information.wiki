@@ -82,7 +82,6 @@ In the video we can see the simple automatic shoe polishing machine.The machine 
 1. Two ON-OFF switches for controlling the dispension of fluid
 1. SCOTCH yoke mechanism.
 
-## WORKING PRINCIIPLE
 ### DC motor(300 rpm)
 Geared DC motors can be defined as an extension of DC motor which already had its insight deatils demstrified hereA geared DC motor has a gear assembly attached to motor.The speed of the motor is counted in terms of rotation of the shaft per minute is termed as RPM.The gear assembly hekps in the increasing of the torque and reducing the speed.Using the correct combination of gears in gear mptor,its speed can be reduced to any desirable figure.This concept where gear reduces the speed of the vehicle but increases its torque is known as gear reduction.This insight will explore all the minor and major details that make the gear head and hence the working of the geared DC motors.
 
